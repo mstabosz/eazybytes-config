@@ -1,0 +1,11 @@
+build:
+  version: 3.0
+
+accounts:
+  message: "Welcome to EazyBank Accounts related local APIs"
+  contactDetails:
+    name: "Mike Stabosz - Developer"
+    email: "mstabosz@eazybank.com"
+  onCallSupport:
+    - 317-697-2175
+    - 302-709-1281

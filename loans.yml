@@ -1,0 +1,11 @@
+build:
+  version: 3.0
+
+loans:
+  message: "Welcome to EazyBank Loans related APIs"
+  contactDetails:
+    name: "Michael Stabosz -- Developer"
+    email: "mstabosz@eazybank.com"
+  onCallSupport:
+    - 317-265-3765
+    - 317-697-2175
