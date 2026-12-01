@@ -1,0 +1,11 @@
+build:
+  version: 2.0
+
+loans:
+  message: "Welcome to EazyBank Loans related QA APIs"
+  contactDetails:
+    name: "David Sanchez -- QA Lead"
+    email: "dsanchez@eazybank.com"
+  onCallSupport:
+    - 317-265-3765
+    - 916-371-3614

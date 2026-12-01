@@ -1,0 +1,11 @@
+build:
+  version: 2.0
+
+accounts:
+  message: "Welcome to EazyBank Accounts related QA APIs"
+  contactDetails:
+    name: "Julie DiMarco -- QA Lead"
+    email: "jdmiarco@eazybank.com"
+  onCallSupport:
+    - 317-265-3765
+    - 302-734-8371
