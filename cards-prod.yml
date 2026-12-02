@@ -2,7 +2,7 @@ build:
   version: 1.0
 
 cards:
-  message: "Welcome to EazyBank Cards related Production APIs"
+  message: "Welcome to EazyBank Cards related prod APIs"
   contactDetails:
     name: "Donald Salazar -- Application Owner"
     email: "dsalazar@eazybank.com"
